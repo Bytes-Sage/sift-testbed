@@ -4,4 +4,4 @@ pyyaml==3.13
 jinja2==2.10
 flask==0.12
 pillow==6.2.0
-cryptography==2.3
+cryptography==50.0.0
